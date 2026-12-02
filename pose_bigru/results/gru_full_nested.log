@@ -1,0 +1,134 @@
+   note: fall time inferred for S4_Fall_15 from ' Falling (FW); Sitting[0 to 1.7]' -> onset 1.7 s
+3126 windows  (pos=427, neg=2699); 0 fall videos without a parsable fall time: []
+validation: nested
+device: mps
+  test 1 | val 2 epoch 1/60 loss 0.4837 (11s)
+  test 1 | val 2 epoch 10/60 loss 0.3000  val AP 0.923 (74s)
+  test 1 | val 2 epoch 20/60 loss 0.2874  val AP 0.930 (146s)
+  test 1 | val 2 epoch 30/60 loss 0.2820  val AP 0.949 (217s)
+  test 1 | val 2 epoch 40/60 loss 0.2815  val AP 0.926 (288s)
+  test 1 | val 2 epoch 50/60 loss 0.2765  val AP 0.941 (358s)
+  test 1 | val 2 epoch 60/60 loss 0.2745  val AP 0.938 (430s)
+  test 1 | val 3 epoch 1/60 loss 0.4889 (438s)
+  test 1 | val 3 epoch 10/60 loss 0.3250  val AP 0.979 (515s)
+  test 1 | val 3 epoch 20/60 loss 0.2986  val AP 0.929 (601s)
+  test 1 | val 3 epoch 30/60 loss 0.2964  val AP 0.944 (686s)
+  test 1 | val 3 epoch 40/60 loss 0.2873  val AP 0.888 (770s)
+  test 1 | val 3 epoch 50/60 loss 0.2924  val AP 0.900 (855s)
+  test 1 | val 3 epoch 60/60 loss 0.2833  val AP 0.827 (941s)
+  test 1 | val 4 epoch 1/60 loss 0.4410 (950s)
+  test 1 | val 4 epoch 10/60 loss 0.3009  val AP 0.880 (1032s)
+  test 1 | val 4 epoch 20/60 loss 0.2913  val AP 0.894 (1121s)
+  test 1 | val 4 epoch 30/60 loss 0.3003  val AP 0.886 (1210s)
+  test 1 | val 4 epoch 40/60 loss 0.2899  val AP 0.931 (1299s)
+  test 1 | val 4 epoch 50/60 loss 0.2770  val AP 0.939 (1386s)
+  test 1 | val 4 epoch 60/60 loss 0.2810  val AP 0.941 (1473s)
+  test 1: chosen epochs=30 (val AP 0.929), threshold=0.89
+  test 1 | final epoch 1/30 loss 0.4716 (1486s)
+  test 1 | final epoch 10/30 loss 0.3001 (1594s)
+  test 1 | final epoch 20/30 loss 0.3034 (2587s)
+  test 1 | final epoch 30/30 loss 0.2956 (2710s)
+subject 1 {'acc': 0.9624413145539906, 'precision': 0.8539325842696629, 'recall': 0.9620253164556962, 'f1': 0.9047619047619048, 'auc': 0.9959873052931091, 'cm': [[334, 13], [3, 76]], 'epochs': 30, 'thr': 0.89, 'val_ap': 0.9290696118375953}
+  test 2 | val 1 epoch 1/60 loss 0.4779 (2718s)
+  test 2 | val 1 epoch 10/60 loss 0.2908  val AP 0.996 (2782s)
+  test 2 | val 1 epoch 20/60 loss 0.2916  val AP 0.993 (2854s)
+  test 2 | val 1 epoch 30/60 loss 0.2787  val AP 1.000 (2926s)
+  test 2 | val 1 epoch 40/60 loss 0.2830  val AP 0.998 (2996s)
+  test 2 | val 1 epoch 50/60 loss 0.2819  val AP 0.998 (3066s)
+  test 2 | val 1 epoch 60/60 loss 0.2882  val AP 1.000 (3136s)
+  test 2 | val 3 epoch 1/60 loss 0.5010 (3141s)
+  test 2 | val 3 epoch 10/60 loss 0.2709  val AP 0.992 (3189s)
+  test 2 | val 3 epoch 20/60 loss 0.2661  val AP 0.939 (3242s)
+  test 2 | val 3 epoch 30/60 loss 0.2564  val AP 0.980 (3297s)
+  test 2 | val 3 epoch 40/60 loss 0.2565  val AP 0.992 (3351s)
+  test 2 | val 3 epoch 50/60 loss 0.2614  val AP 0.991 (3403s)
+  test 2 | val 3 epoch 60/60 loss 0.2538  val AP 0.991 (3456s)
+  test 2 | val 4 epoch 1/60 loss 0.4221 (3462s)
+  test 2 | val 4 epoch 10/60 loss 0.2635  val AP 0.772 (3513s)
+  test 2 | val 4 epoch 20/60 loss 0.2468  val AP 0.725 (3570s)
+  test 2 | val 4 epoch 30/60 loss 0.2516  val AP 0.828 (3626s)
+  test 2 | val 4 epoch 40/60 loss 0.2439  val AP 0.779 (3681s)
+  test 2 | val 4 epoch 50/60 loss 0.2453  val AP 0.781 (3736s)
+  test 2 | val 4 epoch 60/60 loss 0.2490  val AP 0.781 (3791s)
+  test 2: chosen epochs=10 (val AP 0.953), threshold=0.94
+  test 2 | final epoch 1/10 loss 0.4501 (3800s)
+  test 2 | final epoch 10/10 loss 0.2807 (3879s)
+subject 2 {'acc': 0.9651871192341166, 'precision': 0.9133858267716536, 'recall': 0.8, 'f1': 0.8529411764705882, 'auc': 0.9906099738975134, 'cm': [[993, 11], [29, 116]], 'epochs': 10, 'thr': 0.94, 'val_ap': 0.9529416401686309}
+  test 3 | val 1 epoch 1/60 loss 0.4958 (3887s)
+  test 3 | val 1 epoch 10/60 loss 0.3211  val AP 0.994 (4457s)
+  test 3 | val 1 epoch 20/60 loss 0.2908  val AP 0.987 (4544s)
+  test 3 | val 1 epoch 30/60 loss 0.2892  val AP 0.990 (4632s)
+  test 3 | val 1 epoch 40/60 loss 0.2941  val AP 0.961 (4718s)
+  test 3 | val 1 epoch 50/60 loss 0.2933  val AP 0.980 (4803s)
+  test 3 | val 1 epoch 60/60 loss 0.2906  val AP 0.978 (4890s)
+  test 3 | val 2 epoch 1/60 loss 0.4671 (4895s)
+  test 3 | val 2 epoch 10/60 loss 0.2911  val AP 0.910 (4943s)
+  test 3 | val 2 epoch 20/60 loss 0.2710  val AP 0.915 (4997s)
+  test 3 | val 2 epoch 30/60 loss 0.2589  val AP 0.917 (5049s)
+  test 3 | val 2 epoch 40/60 loss 0.2539  val AP 0.935 (5101s)
+  test 3 | val 2 epoch 50/60 loss 0.2520  val AP 0.916 (5153s)
+  test 3 | val 2 epoch 60/60 loss 0.2478  val AP 0.917 (5205s)
+  test 3 | val 4 epoch 1/60 loss 0.4622 (5212s)
+  test 3 | val 4 epoch 10/60 loss 0.2968  val AP 0.899 (5276s)
+  test 3 | val 4 epoch 20/60 loss 0.2899  val AP 0.793 (5350s)
+  test 3 | val 4 epoch 30/60 loss 0.2686  val AP 0.880 (6399s)
+  test 3 | val 4 epoch 40/60 loss 0.2604  val AP 0.899 (6469s)
+  test 3 | val 4 epoch 50/60 loss 0.2641  val AP 0.879 (6538s)
+  test 3 | val 4 epoch 60/60 loss 0.2606  val AP 0.879 (6611s)
+  test 3: chosen epochs=40 (val AP 0.928), threshold=0.80
+  test 3 | final epoch 1/40 loss 0.4722 (6622s)
+  test 3 | final epoch 10/40 loss 0.3024 (6722s)
+  test 3 | final epoch 20/40 loss 0.2884 (6829s)
+  test 3 | final epoch 30/40 loss 0.2758 (6936s)
+  test 3 | final epoch 40/40 loss 0.2726 (7044s)
+subject 3 {'acc': 0.9568965517241379, 'precision': 0.9042553191489362, 'recall': 0.7657657657657657, 'f1': 0.8292682926829268, 'auc': 0.9348678207451389, 'cm': [[692, 9], [26, 85]], 'epochs': 40, 'thr': 0.8, 'val_ap': 0.9284841181198572}
+  test 4 | val 1 epoch 1/60 loss 0.4698 (7055s)
+  test 4 | val 1 epoch 10/60 loss 0.3170  val AP 0.980 (7139s)
+  test 4 | val 1 epoch 20/60 loss 0.2994  val AP 0.996 (7230s)
+  test 4 | val 1 epoch 30/60 loss 0.2811  val AP 0.974 (7318s)
+  test 4 | val 1 epoch 40/60 loss 0.2788  val AP 0.969 (7540s)
+  test 4 | val 1 epoch 50/60 loss 0.2879  val AP 0.966 (7637s)
+  test 4 | val 1 epoch 60/60 loss 0.2745  val AP 0.965 (7728s)
+  test 4 | val 2 epoch 1/60 loss 0.4084 (7734s)
+  test 4 | val 2 epoch 10/60 loss 0.2675  val AP 0.913 (7786s)
+  test 4 | val 2 epoch 20/60 loss 0.2534  val AP 0.936 (7843s)
+  test 4 | val 2 epoch 30/60 loss 0.2438  val AP 0.938 (7900s)
+  test 4 | val 2 epoch 40/60 loss 0.2479  val AP 0.914 (7957s)
+  test 4 | val 2 epoch 50/60 loss 0.2393  val AP 0.921 (8014s)
+  test 4 | val 2 epoch 60/60 loss 0.2442  val AP 0.924 (8071s)
+  test 4 | val 3 epoch 1/60 loss 0.4789 (8078s)
+  test 4 | val 3 epoch 10/60 loss 0.2989  val AP 0.946 (8143s)
+  test 4 | val 3 epoch 20/60 loss 0.2716  val AP 0.971 (8282s)
+  test 4 | val 3 epoch 30/60 loss 0.2576  val AP 0.988 (8354s)
+  test 4 | val 3 epoch 40/60 loss 0.2570  val AP 0.945 (8429s)
+  test 4 | val 3 epoch 50/60 loss 0.2616  val AP 0.978 (8502s)
+  test 4 | val 3 epoch 60/60 loss 0.2627  val AP 0.979 (8574s)
+  test 4: chosen epochs=30 (val AP 0.963), threshold=0.94
+  test 4 | final epoch 1/30 loss 0.4418 (8586s)
+  test 4 | final epoch 10/30 loss 0.2884 (9525s)
+  test 4 | final epoch 20/30 loss 0.2781 (9634s)
+  test 4 | final epoch 30/30 loss 0.2748 (9744s)
+subject 4 {'acc': 0.9539918809201624, 'precision': 0.8372093023255814, 'recall': 0.782608695652174, 'f1': 0.8089887640449438, 'auc': 0.9147570727773672, 'cm': [[633, 14], [20, 72]], 'epochs': 30, 'thr': 0.94, 'val_ap': 0.9627015401777086}
+video-level (max over windows): acc=0.881  precision=0.841  recall=0.937  f1=0.886  auc=0.952
+
+gru_full_nested: pooled LOSO (window-level)  acc=0.960  precision=0.881  recall=0.817  f1=0.848  auc=0.963 (9745s)
+threshold falls_detected  recall  median_delay_s  mean_delay_s  false_alarms  normal_minutes  false_alarms_per_min
+      0.3          75/79   0.949            0.70          0.84            38            14.8                 2.572
+      0.5          75/79   0.949            0.70          0.87            32            14.8                 2.166
+      0.7          75/79   0.949            0.70          0.89            28            14.8                 1.895
+      0.9          74/79   0.937            0.75          0.93            20            14.8                 1.354
+      val          74/79   0.937            0.75          0.94            16            14.8                 1.083
+                        acc  precision  recall  ...    auc  vid_recall  vid_f1
+model                                           ...                           
+gru_full              0.950      0.751   0.953  ...  0.987       0.962   0.831
+gru_full_nested       0.960      0.881   0.817  ...  0.963       0.937   0.886
+logreg_angles_nested  0.950      0.804   0.836  ...  0.951       0.911   0.847
+logreg_coords_nested  0.952      0.812   0.848  ...  0.964       0.911   0.852
+logreg_cues_nested    0.950      0.811   0.824  ...  0.935       0.899   0.830
+logreg_full           0.933      0.716   0.850  ...  0.961       0.911   0.818
+logreg_full_nested    0.945      0.794   0.806  ...  0.942       0.899   0.855
+rf_full_nested        0.959      0.848   0.852  ...  0.982       0.911   0.862
+svm_full_nested       0.949      0.823   0.803  ...  0.974       0.873   0.821
+tree_full_nested      0.931      0.698   0.871  ...  0.891       0.975   0.832
+
+[10 rows x 7 columns]

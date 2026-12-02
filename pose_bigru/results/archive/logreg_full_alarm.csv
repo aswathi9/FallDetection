@@ -1,0 +1,5 @@
+threshold,falls_detected,recall,median_delay_s,mean_delay_s,false_alarms,normal_minutes,false_alarms_per_min
+0.3,73/79,0.924,0.7,0.8,42,14.8,2.843
+0.5,72/79,0.911,0.7,0.81,37,14.8,2.504
+0.7,71/79,0.899,0.7,0.82,34,14.8,2.301
+0.9,71/79,0.899,0.7,0.86,25,14.8,1.692

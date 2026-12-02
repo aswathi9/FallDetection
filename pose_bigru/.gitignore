@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+# dataset (download separately, ~1 GB) and MediaPipe keypoints (regenerate with 02_extract_pose.py)
+GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos-master/
+processed/pose/

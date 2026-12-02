@@ -1,0 +1,11 @@
+numpy<2
+pandas
+scipy==1.13.1
+scikit-learn==1.5.2
+opencv-python
+mediapipe==0.10.14
+torch
+matplotlib
+fastapi
+uvicorn
+python-multipart
