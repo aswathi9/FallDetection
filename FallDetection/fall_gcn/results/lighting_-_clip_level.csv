@@ -1,0 +1,5 @@
+lighting,variant,acc_mean,acc_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,n
+normal light,base,0.938,0.0,0.91,0.0,0.984,0.0,0.946,0.0,113
+normal light,occaug,0.92,0.013,0.884,0.018,0.984,0.0,0.931,0.01,113
+low light,base,0.872,0.0,0.751,0.016,0.971,0.042,0.846,0.006,47
+low light,occaug,0.862,0.015,0.724,0.022,1.0,0.0,0.84,0.015,47
